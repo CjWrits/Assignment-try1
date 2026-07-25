@@ -44,7 +44,7 @@
     "socket.io": "^4.8.1",
     "stripe": "^19.1.0",
     "swagger-ui-express": "^5.0.1",
-    "telnyx": "^6.83.0",
+    "telnyx": "^7.10.0",
     "twilio": "^6.0.2",
     "ws": "^8.21.0",
     "zeptomail": "^6.2.1"
