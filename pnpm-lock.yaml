@@ -332,8 +332,8 @@ importers:
         specifier: ^5.0.1
         version: 5.0.1(express@5.2.1)
       telnyx:
-        specifier: ^6.83.0
-        version: 6.83.0(ws@8.21.0)
+        specifier: ^7.10.0
+        version: 7.10.0(ws@8.21.0)
       twilio:
         specifier: ^6.0.2
         version: 6.0.2
@@ -6899,8 +6899,8 @@ packages:
     resolution: {integrity: sha512-b+u3CEM6FjDHru+nhUSjDofpWSBp2rINziJWgApm72wwGasQ/wKXftZe4tI2Y5HPv6OpzXSZHOFq87H4vfsgsw==}
     engines: {node: '>=6'}
 
-  telnyx@6.83.0:
-    resolution: {integrity: sha512-mcwQGQuJ3KS6DxnJnC6AE3vP0Gts4yUkjlA4xmac2DqOZ3pN0xF0TqPIyChw4PhcfcERhnMwaQZ2KA2Xw8Emww==}
+  telnyx@7.10.0:
+    resolution: {integrity: sha512-/WcxdFtH0t8qRdbcxOAfu5TWcgxrnrtaHNLvSG1CfxIX+JjpW0ZWpefBObWPrkOtA/OSaOQfoA8k5t0Nx3HxMA==}
     peerDependencies:
       ws: ^8.18.0
     peerDependenciesMeta:
@@ -14586,7 +14586,7 @@ snapshots:
 
   tapable@2.3.1: {}
 
-  telnyx@6.83.0(ws@8.21.0):
+  telnyx@7.10.0(ws@8.21.0):
     dependencies:
       standardwebhooks: 1.0.0
     optionalDependencies:
